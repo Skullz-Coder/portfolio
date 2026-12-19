@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prashishya Parajuli — Frontend Developer in Kathmandu</title>
+<meta name="description" content="Portfolio of Prashishya Parajuli, a frontend developer and BSc.CSIT student in Kathmandu building clean interfaces, browser tools and games.">
+<link rel="canonical" href="https://www.prashishya.com.np/">
+<meta name="theme-color" content="#080a07" id="meta-theme">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prashishya Parajuli — Frontend Developer">
+<meta property="og:description" content="Frontend developer and BSc.CSIT student in Kathmandu. Clean interfaces, small browser tools and games.">
+<meta property="og:url" content="https://www.prashishya.com.np/">
+<meta property="og:image" content="https://www.prashishya.com.np/images/profile.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Prashishya Parajuli — Frontend Developer">
+<meta name="twitter:description" content="Frontend developer and BSc.CSIT student in Kathmandu. Clean interfaces, small browser tools and games.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+(function () {
+  var theme = 'dark';
+  try {
+    var saved = localStorage.getItem('portfolio-theme');
+    if (saved === 'light' || saved === 'dark') theme = saved;
+  } catch (error) {}
+  document.documentElement.setAttribute('data-theme', theme);
+  document.documentElement.classList.add('js');
+})();
+</script>
+<style>
+html{background:#080a07}
+html[data-theme="light"]{background:#f2f4ec}
+</style>
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Prashishya Parajuli",
+  "alternateName": "ParaZuli",
+  "url": "https://www.prashishya.com.np/",
+  "image": "https://www.prashishya.com.np/images/profile.jpg",
+  "jobTitle": "Frontend Developer",
+  "description": "Frontend developer and BSc.CSIT student in Kathmandu, Nepal.",
+  "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressCountry": "NP" },
+  "alumniOf": "Sagarmatha College of Science and Technology",
+  "sameAs": [
+    "https://github.com/Skullz-Coder",
+    "https://www.linkedin.com/in/parajuli-prashishya-27081b446/"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="m10.3 3.9-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3.1l-8-14a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="prashishya., back to top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>prashishya<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#now">Now</a>
+      <a href="#education">Education</a>
+      <a href="#playground">Playground</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+      <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+    </button>
+    <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="hero-eyebrow">
+        <span class="namaste" lang="ne">नमस्ते</span>
+        <span class="sep" aria-hidden="true">/</span>
+        <span>Frontend developer in Kathmandu</span>
+      </p>
+      <h1 class="hero-name" id="hero-title">
+        <span class="hero-line">Prashishya</span>
+        <span class="hero-line">Parajuli<span class="hero-dot" aria-hidden="true">.</span></span>
+      </h1>
+      <div class="hero-lower">
+        <div>
+          <p class="hero-sub">I build clean interfaces, small tools you can try right here, and games for the fun of it. Currently in my first semester of BSc.CSIT.</p>
+          <p class="hero-meta">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Kathmandu, Nepal</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <span>27.71° N, 85.32° E</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">View selected work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+            <a class="btn btn-ghost" href="cv.pdf" download="Prashishya-Parajuli-CV.pdf">Download CV <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+        <figure class="portrait-card">
+          <div class="portrait-top">
+            <span class="portrait-file"><span class="status-dot" aria-hidden="true"></span>profile.jpg</span>
+            <span class="portrait-coord">NPT / UTC+5:45</span>
+          </div>
+          <div class="portrait-media">
+            <img src="images/profile.jpg" width="640" height="640" alt="Portrait of Prashishya Parajuli" onerror="this.closest('.portrait-card').classList.add('missing')">
+          </div>
+          <figcaption>
+            <span>Prashishya Parajuli</span>
+            <span>BSc.CSIT · Semester 1</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label"><b>01</b> / Selected work</span>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-meta">4 projects · all in-browser</span>
+      </div>
+      <div class="section-lead reveal">
+        <h2 class="section-title" id="work-title">Small tools, built to be used</h2>
+        <p>Everything here runs in the browser. Open a project and try it without leaving this page.</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">All <span class="count">4</span></button>
+        <button class="filter" type="button" data-filter="web" aria-pressed="false">Web <span class="count">1</span></button>
+        <button class="filter" type="button" data-filter="security" aria-pressed="false">Security <span class="count">1</span></button>
+        <button class="filter" type="button" data-filter="design" aria-pressed="false">Design <span class="count">1</span></button>
+        <button class="filter" type="button" data-filter="game" aria-pressed="false">Game <span class="count">1</span></button>
+      </div>
+      <p class="visually-hidden" id="filter-status" role="status" aria-live="polite">Showing all 4 projects</p>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project reveal" data-project data-category="web" style="--i:0">
+          <div class="project-media">
+            <div class="mini-site" aria-hidden="true">
+              <div class="mini-chrome"><i></i><i></i><i></i><span class="mini-url">prashishya.com.np</span></div>
+              <div class="mini-canvas">
+                <div>
+                  <div class="mini-kicker">frontend developer · kathmandu</div>
+                  <div class="mini-title">Prashishya<br>Parajuli<em>.</em></div>
+                </div>
+                <div class="mini-row"><span class="mini-rule"></span><span class="mini-cta">View work</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top"><span>01</span><span class="project-cat">Web</span></div>
+            <h3 class="project-title"><span class="static-title">This portfolio</span></h3>
+            <p class="project-desc">The site you're on: static, fast, and its contact form lands straight in my inbox. Rebuilt from scratch with a new theme.</p>
+            <div class="project-foot"><span>HTML · CSS · JavaScript</span><span class="project-status"><span class="status-dot" aria-hidden="true"></span>Live · you're here</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-project data-category="security" style="--i:1">
+          <div class="project-media">
+            <div class="pw-preview" aria-hidden="true">
+              <div class="pw-preview-head"><span>Password strength</span><span class="pw-badge">Excellent</span></div>
+              <div class="pw-field"><span>••••••••••••••</span><span class="pw-count">18 chars · 94 bits</span></div>
+              <div class="pw-meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+              <ul class="pw-checks">
+                <li>12+ characters</li>
+                <li>Upper + lower</li>
+                <li>Number + symbol</li>
+                <li>No patterns</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top"><span>02</span><span class="project-cat">Security</span></div>
+            <h3 class="project-title"><a class="open" href="projects/password-lab.html" data-src="projects/password-lab.html" data-title="Password Lab" target="_blank" rel="noopener" aria-label="Open a live preview of Password Lab">Password Lab <svg class="icon project-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+            <p class="project-desc">Test a password against a live checklist, see how long an attacker would need, or generate a strong one. Everything runs in your browser.</p>
+            <div class="project-foot"><span>HTML · CSS · JavaScript</span><span class="project-status"><span class="status-dot" aria-hidden="true"></span>Live</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-project data-category="design" style="--i:2">
+          <div class="project-media">
+            <div class="palette-preview" aria-hidden="true">
+              <div class="palette-head"><span>Fern / analogous</span><span>5 colours</span></div>
+              <div class="palette-swatches">
+                <div class="swatch" style="background:#0B1D12;color:#E9F5EC">0B1D12</div>
+                <div class="swatch" style="background:#1F4D2E;color:#E9F5EC">1F4D2E</div>
+                <div class="swatch" style="background:#4F9D69;color:#0B1D12">4F9D69</div>
+                <div class="swatch" style="background:#A7D8B3;color:#0B1D12">A7D8B3</div>
+                <div class="swatch" style="background:#E9F5EC;color:#0B1D12">E9F5EC</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top"><span>03</span><span class="project-cat">Design</span></div>
+            <h3 class="project-title"><a class="open" href="projects/palette-forge.html" data-src="projects/palette-forge.html" data-title="Palette Forge" target="_blank" rel="noopener" aria-label="Open a live preview of Palette Forge">Palette Forge <svg class="icon project-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+            <p class="project-desc">Generates colour palettes from real colour harmonies. Lock favourites, check contrast, preview it live, then copy the CSS or a share link.</p>
+            <div class="project-foot"><span>JavaScript · Colour theory</span><span class="project-status"><span class="status-dot" aria-hidden="true"></span>Live</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal" data-project data-category="game" style="--i:3">
+          <div class="project-media">
+            <div class="snake-preview" aria-hidden="true">
+              <div class="snake-top"><span>Score <b>12</b></span><span>Best <b>34</b></span></div>
+              <div class="snake-board">
+                <svg viewBox="0 0 240 170" role="presentation" focusable="false">
+                  <defs>
+                    <pattern id="snake-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                      <path d="M20 0H0v20" fill="none" stroke="var(--line)" stroke-width="1"/>
+                    </pattern>
+                  </defs>
+                  <rect width="240" height="170" fill="url(#snake-grid)"/>
+                  <g fill="var(--lime-text)">
+                    <rect x="62" y="52" width="17" height="17" rx="4" opacity=".4"/>
+                    <rect x="82" y="52" width="17" height="17" rx="4" opacity=".55"/>
+                    <rect x="102" y="52" width="17" height="17" rx="4" opacity=".7"/>
+                    <rect x="122" y="52" width="17" height="17" rx="4" opacity=".85"/>
+                    <rect x="142" y="52" width="17" height="17" rx="4"/>
+                    <rect x="142" y="72" width="17" height="17" rx="4" opacity=".82"/>
+                    <rect x="142" y="92" width="17" height="17" rx="4" opacity=".65"/>
+                    <rect x="122" y="92" width="17" height="17" rx="4" opacity=".5"/>
+                    <circle cx="192" cy="60" r="6"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top"><span>04</span><span class="project-cat">Game</span></div>
+            <h3 class="project-title"><a class="open" href="projects/snake.html" data-src="projects/snake.html" data-title="Snake" target="_blank" rel="noopener" aria-label="Open a live preview of Snake">Snake <svg class="icon project-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></h3>
+            <p class="project-desc">The classic snake game with keyboard and on-screen controls, so it works on phones too.</p>
+            <div class="project-foot"><span>Canvas · JavaScript</span><span class="project-status"><span class="status-dot" aria-hidden="true"></span>Live</span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="work-more reveal"><a href="https://github.com/Skullz-Coder" target="_blank" rel="noopener">More on GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label"><b>02</b> / About</span>
+        <span class="section-rule" aria-hidden="true"></span>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <h2 class="section-title" id="about-title">Frontend first, games next</h2>
+          <p>I'm Prashishya, a frontend developer in Kathmandu and a first-semester BSc.CSIT student at Sagarmatha College of Science and Technology. I like the part of the web where design meets code: layouts that hold up on any screen, interfaces that respond immediately, and tools that do one thing well.</p>
+          <p>Outside class I play games and make them. My next goals are game development, cybersecurity and web design — and everything on this site is part of getting there.</p>
+        </div>
+        <aside class="glance reveal" aria-label="Quick facts">
+          <p class="panel-label">At a glance</p>
+          <dl>
+            <div><dt>Based in</dt><dd>Kathmandu, Nepal</dd></div>
+            <div><dt>Studying</dt><dd>BSc.CSIT at Sagarmatha College of Science and Technology</dd></div>
+            <div><dt>Semester</dt><dd>1 of 8 · 2026</dd></div>
+            <div><dt>Focus</dt><dd>Frontend, game development, cybersecurity</dd></div>
+            <div><dt>Now</dt><dd>Working on Nepal Yatra</dd></div>
+          </dl>
+        </aside>
+      </div>
+      <div class="toolkit reveal" aria-label="Toolkit">
+        <div class="tool-group">
+          <h3>Languages</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+        <div class="tool-group">
+          <h3>Tools</h3>
+          <p>Git and GitHub, VS Code</p>
+        </div>
+        <div class="tool-group">
+          <h3>Exploring</h3>
+          <p>Game development, cybersecurity, UI and web design</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="now" aria-labelledby="now-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label"><b>03</b> / Now</span>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-meta">Updated December 2026</span>
+      </div>
+      <div class="section-lead reveal">
+        <h2 class="section-title" id="now-title">The current queue</h2>
+        <p>A snapshot, not a roadmap. I update it when things change.</p>
+      </div>
+      <div class="now-grid reveal">
+        <div class="now-cell">
+          <h3>Building</h3>
+          <ul>
+            <li class="now-current">Nepal Yatra</li>
+            <li>Password Lab and Palette Forge polish</li>
+            <li>Small tools that run in the browser</li>
+          </ul>
+        </div>
+        <div class="now-cell">
+          <h3>Learning</h3>
+          <ul>
+            <li>Game development</li>
+            <li>Cybersecurity foundations</li>
+            <li>UI and web design</li>
+          </ul>
+        </div>
+        <div class="now-cell">
+          <h3>Next</h3>
+          <ul>
+            <li>Second semester</li>
+            <li>A first finished game</li>
+            <li>More security experiments</li>
+          </ul>
+        </div>
+        <div class="now-cell">
+          <h3>Playing</h3>
+          <ul>
+            <li>Minecraft</li>
+            <li>Valorant</li>
+            <li>GTA V</li>
+            <li>Days Gone</li>
+            <li>God of War</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="education-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label"><b>04</b> / Education</span>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-meta">3 entries</span>
+      </div>
+      <div class="section-lead reveal">
+        <h2 class="section-title" id="education-title">Learning, in order</h2>
+        <p>The places and grades that got me here. Open an entry for the map and a few photos.</p>
+      </div>
+
+      <ul class="edu-list reveal">
+        <li class="edu-item">
+          <details class="edu">
+            <summary>
+              <span class="edu-label"><span class="status-dot" aria-hidden="true"></span>Current</span>
+              <span>
+                <span class="edu-name">BSc.CSIT</span>
+                <span class="edu-school">Tribhuvan University · Sagarmatha College of Science and Technology, Sanepa</span>
+              </span>
+              <span class="edu-end">
+                <span class="edu-grade">Semester 1</span>
+                <svg class="icon edu-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </span>
+            </summary>
+            <div class="edu-panel">
+              <div class="edu-map">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Sagarmatha+College+of+Science+and+Technology+Sanepa+Nepal" target="_blank" rel="noopener">Open Sagarmatha College in Google Maps <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <iframe class="edu-frame" title="Map of Sagarmatha College of Science and Technology" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://www.google.com/maps?q=Sagarmatha+College+of+Science+and+Technology+Sanepa+Nepal&amp;output=embed"></iframe>
+              </div>
+              <div class="edu-photos">
+                <figure class="edu-photo" data-hint="images/sagarmatha-1.jpg">
+                  <img src="images/sagarmatha-1.jpg" alt="Sagarmatha College of Science and Technology" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+                  <figcaption>Sagarmatha College</figcaption>
+                </figure>
+                <figure class="edu-photo" data-hint="images/sagarmatha-2.jpg">
+                  <img src="images/sagarmatha-2.jpg" alt="Sagarmatha College campus" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+                  <figcaption>Campus</figcaption>
+                </figure>
+              </div>
+            </div>
+          </details>
+        </li>
+        <li class="edu-item">
+          <details class="edu">
+            <summary>
+              <span class="edu-label">Grade 11–12</span>
+              <span>
+                <span class="edu-name">+2</span>
+                <span class="edu-school">Kavya School, New Baneshwor</span>
+              </span>
+              <span class="edu-end">
+                <span class="edu-grade">A</span>
+                <svg class="icon edu-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </span>
+            </summary>
+            <div class="edu-panel">
+              <div class="edu-map">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Kavya+School+New+Baneshwor+Kathmandu+Nepal" target="_blank" rel="noopener">Open Kavya School in Google Maps <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <iframe class="edu-frame" title="Map of Kavya School" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://www.google.com/maps?q=Kavya+School+New+Baneshwor+Kathmandu+Nepal&amp;output=embed"></iframe>
+              </div>
+              <div class="edu-photos">
+                <figure class="edu-photo" data-hint="images/kavya-1.jpg">
+                  <img src="images/kavya-1.jpg" alt="Kavya School" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+                  <figcaption>Kavya School</figcaption>
+                </figure>
+                <figure class="edu-photo" data-hint="images/kavya-2.jpg">
+                  <img src="images/kavya-2.jpg" alt="Kavya School campus" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+                  <figcaption>Campus</figcaption>
+                </figure>
+              </div>
+            </div>
+          </details>
+        </li>
+        <li class="edu-item">
+          <details class="edu">
+            <summary>
+              <span class="edu-label">SEE</span>
+              <span>
+                <span class="edu-name">Secondary education</span>
+                <span class="edu-school">Everest English School, Bhaktapur</span>
+              </span>
+              <span class="edu-end">
+                <span class="edu-grade">A</span>
+                <svg class="icon edu-chevron" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+              </span>
+            </summary>
+            <div class="edu-panel">
+              <div class="edu-map">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Everest+English+School+Bhaktapur+Nepal" target="_blank" rel="noopener">Open Everest English School in Google Maps <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <iframe class="edu-frame" title="Map of Everest English School" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://www.google.com/maps?q=Everest+English+School+Bhaktapur+Nepal&amp;output=embed"></iframe>
+              </div>
+              <div class="edu-photos">
+                <figure class="edu-photo" data-hint="images/everest-1.jpg">
+                  <img src="images/everest-1.jpg" alt="Everest English School" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+                  <figcaption>Everest English School</figcaption>
+                </figure>
+                <figure class="edu-photo" data-hint="images/everest-2.webp">
+                  <img src="images/everest-2.webp" alt="Everest English School crest" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+                  <figcaption>School crest</figcaption>
+                </figure>
+              </div>
+            </div>
+          </details>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="playground" aria-labelledby="playground-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label"><b>05</b> / Playground</span>
+        <span class="section-rule" aria-hidden="true"></span>
+        <span class="section-meta">Built for the browser</span>
+      </div>
+      <div class="section-lead reveal">
+        <h2 class="section-title" id="playground-title">Games and a little mischief</h2>
+        <p>A security lesson disguised as a form, plus the games that keep me away from the editor.</p>
+      </div>
+      <div class="play-grid">
+        <article class="trap-card reveal">
+          <p class="card-kicker"><span class="status-dot" aria-hidden="true"></span>spot-the-trap.js</p>
+          <h3>Spot the trap</h3>
+          <p>A tiny cybersecurity game I made. Type a name, press Start, and find out what a fake site can collect.</p>
+          <form id="trap-form" class="trap-form">
+            <div class="field">
+              <label for="trap-name">Your name</label>
+              <input id="trap-name" name="trap-name" autocomplete="off" maxlength="40">
+            </div>
+            <button class="btn btn-primary" type="submit">Start</button>
+          </form>
+          <p class="trap-note">Nothing is saved or sent. The warning is the whole point.</p>
+          <p id="trap-msg" role="status" aria-live="polite"></p>
+        </article>
+        <aside class="games-card reveal" aria-labelledby="games-title">
+          <div class="games-head"><h3 id="games-title">Games I play</h3><span>05 titles</span></div>
+          <ol class="game-list">
+            <li><span class="game-index">01</span>Minecraft</li>
+            <li><span class="game-index">02</span>Valorant</li>
+            <li><span class="game-index">03</span>GTA V</li>
+            <li><span class="game-index">04</span>Days Gone</li>
+            <li><span class="game-index">05</span>God of War</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label"><b>06</b> / Contact</span>
+        <span class="section-rule" aria-hidden="true"></span>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-copy reveal">
+          <h2 class="section-title" id="contact-title">Tell me what you're building</h2>
+          <p>Have a project, a question, or just want to talk games? Send a message and it lands straight in my inbox.</p>
+          <a class="contact-email" href="mailto:rate.prashishya@gmail.com">rate.prashishya@gmail.com <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+          <div class="contact-links">
+            <a class="contact-link" href="https://github.com/Skullz-Coder" target="_blank" rel="noopener">
+              GitHub <span class="contact-handle">@Skullz-Coder</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/parajuli-prashishya-27081b446/" target="_blank" rel="noopener">
+              LinkedIn <span class="contact-handle">Prashishya Parajuli</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="form-card reveal">
+          <form id="contact-form">
+            <input type="hidden" name="access_key" value="6ca142fb-c834-4474-94ed-120dad9abed3">
+            <input type="hidden" name="subject" value="New message from my portfolio">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" type="email" name="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send message <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            <p id="status" role="status" aria-live="polite"></p>
+            <p class="form-note">Your message goes straight to my inbox. No account needed.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="warn" class="warn-dialog" aria-labelledby="warn-title">
+  <div class="warn-head">
+    <span class="warn-icon" aria-hidden="true"><svg class="icon"><use href="#i-alert"/></svg></span>
+    <h2 id="warn-title">Never share personal details on random websites</h2>
+  </div>
+  <p>You just typed your name into a form on a website you don't know. Fake websites collect exactly this kind of information to scam or track people.</p>
+  <p>This page doesn't save or send anything you type. Before you enter personal details anywhere, check three things:</p>
+  <ul class="warn-list">
+    <li>Does the web address look right and start with https://?</li>
+    <li>Do you know and trust who runs the site?</li>
+    <li>Does the site really need this information?</li>
+  </ul>
+  <button class="btn btn-primary" id="warn-close" type="button">I understand</button>
+</dialog>
+
+<dialog id="pv-dlg" aria-labelledby="pv-title">
+  <div class="pv-head">
+    <strong id="pv-title">Live preview</strong>
+    <a id="pv-new" href="#" target="_blank" rel="noopener"><span>Open in new tab</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+    <button class="icon-btn pv-close" id="pv-close" type="button" aria-label="Close preview"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <iframe id="pv-frame" title="Live project preview" src="about:blank"></iframe>
+</dialog>
+
+<footer class="statusbar" aria-label="Site status">
+  <div class="statusbar-inner">
+    <span class="status-live"><span class="status-dot" aria-hidden="true"></span>Kathmandu, Nepal</span>
+    <span class="status-time"><span data-clock>--:--:--</span> NPT</span>
+    <span class="status-copy">© <span data-year>2026</span> Prashishya Parajuli</span>
+    <span class="status-links">
+      <a href="https://github.com/Skullz-Coder" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/parajuli-prashishya-27081b446/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:rate.prashishya@gmail.com">Email</a>
+    </span>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
+
